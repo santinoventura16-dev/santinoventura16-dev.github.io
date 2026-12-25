@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Análisis independiente de geopolítica, política, economía, geografía, sociedad, ambiente y tecnología.">
+  <meta name="theme-color" content="#081321">
+  <title>Tu Nombre | Análisis y perspectiva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"><span>OBSERVATORIO PERSONAL</span><span id="today"></span></div>
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark">N<span>·</span></span>
+      <span class="brand-copy"><strong>TU NOMBRE</strong><small>ANÁLISIS · TERRITORIO · PODER</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#articulos">Artículos</a><a href="#secciones">Secciones</a><a href="#sobre-mi">Sobre mí</a>
+      <a class="nav-contact" href="mailto:tuemail@ejemplo.com">Contacto ↗</a>
+    </nav>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="hero-grid"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="live-dot"></span> IDEAS PARA ENTENDER UN MUNDO EN TRANSFORMACIÓN</div>
+        <h1>El mundo no se explica.<br><em>Se analiza.</em></h1>
+        <p class="hero-lead">Un espacio independiente para explorar las relaciones entre territorio, poder, economía y sociedad. Información, contexto y perspectiva crítica.</p>
+        <div class="hero-actions"><a class="button button-light" href="#articulos">Explorar artículos <span>↘</span></a><a class="text-link" href="#sobre-mi">Conocé al autor <span>→</span></a></div>
+      </div>
+      <div class="hero-aside">
+        <div class="orbit">
+          <div class="orbit-ring ring-one"></div><div class="orbit-ring ring-two"></div>
+          <div class="globe">◎</div><span class="coord coord-a">38°00′ S</span><span class="coord coord-b">57°33′ O</span>
+          <span class="orbit-point"></span>
+        </div>
+        <div class="hero-note"><span class="mono">01 / PERSPECTIVA</span><p>Leer el presente.<br>Comprender sus fuerzas.<br>Imaginar futuros.</p></div>
+      </div>
+      <div class="hero-bottom"><span>GEOPOLÍTICA / ECONOMÍA / GEOGRAFÍA</span><span>MAR DEL PLATA · ARGENTINA</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Temas"><div>EL TERRITORIO IMPORTA <b>✳</b> EL PODER SE TRANSFORMA <b>✳</b> LOS DATOS CUENTAN HISTORIAS <b>✳</b> EL FUTURO ESTÁ EN DISPUTA <b>✳</b></div></section>
+
+    <section class="section-wrap" id="articulos">
+      <div class="section-heading"><div><div class="eyebrow dark">CUADERNO DE ANÁLISIS <span>— 01</span></div><h2>Ideas en circulación<span class="accent">.</span></h2></div><p>Artículos, ensayos y apuntes para mirar más allá de los titulares.</p></div>
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="filter active" data-filter="Todos">Todos</button>
+          <button class="filter" data-filter="Geopolítica">Geopolítica</button>
+          <button class="filter" data-filter="Economía">Economía</button>
+          <button class="filter" data-filter="Geografía">Geografía</button>
+          <button class="filter" data-filter="Política">Política</button>
+        </div>
+        <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Buscar artículos…" aria-label="Buscar artículos"></label>
+      </div>
+      <div class="article-grid" id="articleGrid"></div>
+      <p class="empty-state" id="emptyState" hidden>No encontramos artículos con esa búsqueda.</p>
+      <div class="editor-note"><span class="mono">NOTA EDITORIAL</span><p>Este sitio reúne análisis y opiniones personales. Los artículos distinguen, cuando corresponde, entre información, interpretación y valoración.</p></div>
+    </section>
+
+    <section class="topics-section" id="secciones">
+      <div class="section-wrap">
+        <div class="section-heading light-heading"><div><div class="eyebrow">ÁREAS DE INTERÉS <span>— 02</span></div><h2>Una mirada <em>integral.</em></h2></div><p>Los fenómenos contemporáneos no ocurren de manera aislada. Estas son las lentes desde las que los observo.</p></div>
+        <div class="topic-grid">
+          <a href="#articulos" class="topic-card"><span class="topic-num">01</span><span class="topic-icon">◉</span><strong>Geopolítica</strong><small>Actores, conflictos y orden mundial</small><span class="topic-arrow">↗</span></a>
+          <a href="#articulos" class="topic-card"><span class="topic-num">02</span><span class="topic-icon">⌘</span><strong>Política</strong><small>Instituciones, ideas y poder</small><span class="topic-arrow">↗</span></a>
+          <a href="#articulos" class="topic-card"><span class="topic-num">03</span><span class="topic-icon">▥</span><strong>Economía</strong><small>Producción, mercados y desarrollo</small><span class="topic-arrow">↗</span></a>
+          <a href="#articulos" class="topic-card"><span class="topic-num">04</span><span class="topic-icon">⌖</span><strong>Geografía</strong><small>Territorio, escalas y dinámicas espaciales</small><span class="topic-arrow">↗</span></a>
+          <a href="#articulos" class="topic-card"><span class="topic-num">05</span><span class="topic-icon">◎</span><strong>Sociedad</strong><small>Cultura, población y transformaciones</small><span class="topic-arrow">↗</span></a>
+          <a href="#articulos" class="topic-card"><span class="topic-num">06</span><span class="topic-icon">♧</span><strong>Ambiente y recursos</strong><small>Energía, naturaleza y sostenibilidad</small><span class="topic-arrow">↗</span></a>
+          <a href="#articulos" class="topic-card"><span class="topic-num">07</span><span class="topic-icon">⌬</span><strong>Tecnología</strong><small>Innovación, datos y sociedad digital</small><span class="topic-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-wrap" id="sobre-mi">
+      <div class="about-visual"><div class="about-coordinate">38°00′ S<br>57°33′ O</div><div class="about-monogram">N<span>.</span></div><div class="about-caption">PENSAMIENTO / TERRITORIO / ACTUALIDAD</div></div>
+      <div class="about-copy"><div class="eyebrow dark">QUIÉN ESCRIBE <span>— 03</span></div><h2>Curiosidad por el mundo.<br><em>Compromiso con las ideas.</em></h2>
+        <p class="about-intro">Soy <strong>Tu Nombre</strong>, estudiante de Geografía y Periodismo Digital, interesado en comprender los procesos que dan forma al mundo contemporáneo.</p>
+        <p>Este espacio nace como un proyecto personal y profesional: una plataforma para publicar investigaciones, ensayos y reflexiones sobre geopolítica, política, economía, territorio y tecnología.</p>
+        <p>Mi objetivo es combinar la mirada espacial de la Geografía con las herramientas del análisis periodístico: contextualizar, contrastar fuentes y formular preguntas relevantes.</p>
+        <div class="about-tags"><span>GEOGRAFÍA</span><span>PERIODISMO</span><span>ANÁLISIS</span></div>
+        <a class="button button-dark" href="mailto:tuemail@ejemplo.com">Escribime <span>↗</span></a>
+      </div>
+    </section>
+    <section class="quote-band"><div class="quote-mark">“</div><blockquote>Comprender el mundo exige mirar las conexiones: entre lugares, procesos, intereses y personas.</blockquote><span class="mono">UNA PREMISA PARA PENSAR EL PRESENTE</span></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">N<span>·</span></span><span class="brand-copy"><strong>TU NOMBRE</strong><small>ANÁLISIS · TERRITORIO · PODER</small></span></a><p>Un proyecto personal de análisis y divulgación.</p><div class="footer-bottom"><span>© <span id="year"></span> TU NOMBRE. Todos los derechos reservados.</span><a href="#inicio">VOLVER ARRIBA ↑</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
