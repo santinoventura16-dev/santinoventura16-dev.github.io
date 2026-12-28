@@ -2,14 +2,14 @@
 const articles = [
   {
     category:"Geopolítica",
-    date:"BORRADOR · 6 MIN",
+    date:"PUBLICADO · 6 MIN",
     title:"La geografía del poder: por qué el territorio sigue importando",
     desc:"Una aproximación a la relación entre espacio, recursos, fronteras y capacidad de influencia en el sistema internacional.",
     symbol:"⌖",
     label:"TERRITORIO / PODER",
     url:"articulos/primer-articulo.html"
   },
-  {category:"Economía",date:"BORRADOR · 5 MIN",title:"Recursos estratégicos y desarrollo: una agenda para el siglo XXI",desc:"Energía, minerales críticos e infraestructura: los recursos naturales como factores de competencia y oportunidad.",symbol:"▥",label:"RECURSOS / DESARROLLO"},
+  {category:"Economía",date:"Borrador · 5 MIN",title:"Recursos estratégicos y desarrollo: una agenda para el siglo XXI",desc:"Energía, minerales críticos e infraestructura: los recursos naturales como factores de competencia y oportunidad.",symbol:"▥",label:"RECURSOS / DESARROLLO"},
   {category:"Geografía",date:"BORRADOR · 7 MIN",title:"Pensar en escalas: de lo local a lo global",desc:"Cómo se conectan los procesos territoriales y por qué cambiar la escala de análisis transforma las preguntas.",symbol:"◎",label:"ESCALAS / ESPACIO"},
   {category:"Política",date:"BORRADOR · 4 MIN",title:"Instituciones, ideas y decisiones públicas",desc:"Una invitación a observar cómo las reglas, los actores y las ideas intervienen en la construcción de políticas.",symbol:"⌘",label:"ESTADO / SOCIEDAD"},
   {category:"Ambiente y recursos",date:"BORRADOR · 6 MIN",title:"Ambiente y producción: tensiones de un territorio en disputa",desc:"Una mirada sobre los desafíos de compatibilizar actividad económica, planificación y sostenibilidad ambiental.",symbol:"♧",label:"AMBIENTE / PRODUCCIÓN"},
